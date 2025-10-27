@@ -1,0 +1,84 @@
+body {
+    padding-top: 50px;
+    padding-bottom: 50px;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    gap: 30px;
+    background: linear-gradient(#E4004B, #ED775A, #FAD691, #C9CDCF);
+}
+
+h1 {
+    font-family: "Alfa Slab One", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 50px;
+    color: #A6B28B;
+    text-shadow: 2px 2px 4px #000000;
+}
+
+#count-el {
+    font-family: "Alfa Slab One", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 80px;
+}
+
+#increment-btn {
+    font-family: "Climate Crisis", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings:
+    "YEAR" 1979;
+    font-size: 30px;
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: none;
+    background: #96A78D;
+}
+
+#increment-btn:hover {
+    background: #A6B28B;
+    cursor: pointer;
+}
+
+#decrement-btn {
+    font-family: "Climate Crisis", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings:
+    "YEAR" 1979;
+    font-size: 30px;
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: none;
+    background: #E62727;
+}
+
+#decrement-btn:hover {
+    background: #FF4C4C;
+    cursor: pointer;
+}
+
+#reset-btn {
+    font-family: "Climate Crisis", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings:
+    "YEAR" 1979;
+    font-size: 30px;
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: none;
+    background: #344F1F;
+}
+
+#reset-btn:hover {
+    background: #4E7031;
+    cursor: pointer;
+}
